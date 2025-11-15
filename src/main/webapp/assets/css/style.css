@@ -25,3 +25,19 @@ body {
     height: 200px;
     object-fit: scale-down;
 }
+.list-group-item {
+    color: #28a745 !important;
+    border: none;
+    padding: 10px 15px;
+}
+
+.list-group-item:hover {
+    background-color: #f8f9fa;
+    color: #28a745 !important;
+}
+
+.list-group-item.active {
+    background-color: #f5f5dc !important; 
+    color: #28a745 !important;
+    border-color: #f5f5dc;
+}

@@ -8,10 +8,10 @@
     <div class="collapse navbar-collapse" id="navbarColor01">
       <ul class="navbar-nav me-auto">
         <li class="nav-item">
-          <a class="nav-link active" href="#">Trang chủ </a>
+          <a class="nav-link active" href="trang-chu">Trang Chính </a>
         </li>
         <li class="nav-item">
-          <a class="nav-link" href="#">Sản phẩm</a>
+          <a class="nav-link" href="san-pham">Sản Phẩm Bạn Cần Tìm</a>
         </li>         
      
     </div>
